@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Workou",
+    "slug": "workou",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.workou.app"
+    },
+    "android": {
+      "package": "com.workou.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#061327"
+      }
+    }
+  }
+}
+
